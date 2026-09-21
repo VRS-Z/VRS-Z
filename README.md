@@ -1,12 +1,8 @@
 <div align="center">
 
-<sub>● SISTEMA ONLINE // ROOT ACCESS: GRANTED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;BUILD: GITHUB_PROFILE_v1.sh</sub>
+<img src="assets/hero.svg" alt="~/otavio" width="100%" />
 
-# ~/otavio
-
-[`./sobre`](#sobre) &nbsp;&nbsp;·&nbsp;&nbsp; [`./projetos`](#projetos) &nbsp;&nbsp;·&nbsp;&nbsp; [`./stack`](#stack) &nbsp;&nbsp;·&nbsp;&nbsp; [`./contato`](#contato)
-
-<br>
+<br><br>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=FF2222&background=0D0303&center=true&vCenter=true&width=760&height=50&lines=%24+whoami;%3E+Ot%C3%A1vio+Mendes%2C+Desenvolvedor+FullStack;%24+cat+sobre.txt;%3E+Construindo+produtos+reais%2C+em+produ%C3%A7%C3%A3o" alt="typing banner" />
 
@@ -18,10 +14,11 @@
 
 ```
 $ ls --habilidades -la
---desenvolvimento_web
---gestao_redes_sociais
---trafego_pago
 ```
+
+![Desenvolvimento Web](https://img.shields.io/badge/Desenvolvimento%20Web-FF2222?style=flat-square)
+![Gestão de Redes Sociais](https://img.shields.io/badge/Gest%C3%A3o%20de%20Redes%20Sociais-FF2222?style=flat-square)
+![Tráfego Pago](https://img.shields.io/badge/Tr%C3%A1fego%20Pago-FF2222?style=flat-square)
 
 Desenvolvo sites e sistemas web modernos, rápidos e sob medida, e cuido também da gestão de redes
 sociais e tráfego pago dos projetos que assino — do código ao resultado em cliente/venda real.
@@ -95,8 +92,8 @@ contato.sh                                                          ● CONEXÃO
 <div align="center">
 
 [![WhatsApp](https://img.shields.io/badge/conectar%20--whatsapp-FF2222?style=for-the-badge&logo=whatsapp&logoColor=0D0303)](https://wa.me/5588996293537)
-[![Instagram](https://img.shields.io/badge/Instagram-FF2222?style=for-the-badge&logo=instagram&logoColor=0D0303)](https://www.instagram.com/vrs_software/)
-[![Email](https://img.shields.io/badge/Email-FF2222?style=for-the-badge&logo=gmail&logoColor=0D0303)](mailto:vrssoftware71@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-FF2222?style=for-the-badge&logo=instagram&logoColor=0D0303)](https://www.instagram.com/iamsadbel/)
+[![Email](https://img.shields.io/badge/Email-FF2222?style=for-the-badge&logo=gmail&logoColor=0D0303)](mailto:omendes222@gmail.com)
 [![Portfólio](https://img.shields.io/badge/Portfólio-FF2222?style=for-the-badge)](https://vrs-z.github.io/Portfolio/)
 
 <br>
@@ -105,6 +102,6 @@ contato.sh                                                          ● CONEXÃO
 
 <br><br>
 
-<sub>root@otavio-mendes:~$ <b style="color:#FF2222">▮</b></sub>
+<sub>root@otavio-mendes:~$ ▮</sub>
 
 </div>
