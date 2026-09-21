@@ -8,40 +8,21 @@
 
 </div>
 
----
+<br>
 
-## sobre
-
-```
-$ ls --habilidades -la
-```
-
-![Desenvolvimento Web](https://img.shields.io/badge/Desenvolvimento%20Web-FF2222?style=flat-square)
-![Gestão de Redes Sociais](https://img.shields.io/badge/Gest%C3%A3o%20de%20Redes%20Sociais-FF2222?style=flat-square)
-![Tráfego Pago](https://img.shields.io/badge/Tr%C3%A1fego%20Pago-FF2222?style=flat-square)
-
-Desenvolvo sites e sistemas web modernos, rápidos e sob medida, e cuido também da gestão de redes
-sociais e tráfego pago dos projetos que assino — do código ao resultado em cliente/venda real.
+<img src="assets/sobre.svg" alt="sobre" width="100%" />
 
 Portfólio completo: **[vrs-z.github.io/Portfolio](https://vrs-z.github.io/Portfolio/)**
 
----
+<br>
 
-## projetos
+<img src="assets/projeto.svg" alt="projetos" width="100%" />
 
-**`PROCESSO: fiore_di_campo.exe` — `STATUS: EM PRODUÇÃO`**
+<div align="center">
 
-### [Fiore di Campo →](https://www.fioredicampo.com.br/)
+[![acessar](https://img.shields.io/badge/%24%20./acessar.sh%20▶-FF2222?style=for-the-badge&logoColor=0D0303)](https://www.fioredicampo.com.br/)
 
-Principal referência do meu trabalho hoje: e-commerce completo de mel para uma fazenda de Boa
-Viagem, CE — frontend em React + TypeScript, backend em Laravel com API REST, banco de dados,
-pagamento real (PIX + cartão), frete real, e painel administrativo/operacional próprios. Em
-produção e uso real, vendendo de verdade.
-
-![React](https://img.shields.io/badge/React-0D0303?style=flat-square&logo=react&logoColor=FF2222)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D0303?style=flat-square&logo=typescript&logoColor=FF2222)
-![Laravel](https://img.shields.io/badge/Laravel-0D0303?style=flat-square&logo=laravel&logoColor=FF2222)
-![API REST](https://img.shields.io/badge/API%20REST-0D0303?style=flat-square&logo=fastapi&logoColor=FF2222)
+</div>
 
 <br>
 
@@ -55,34 +36,17 @@ produção e uso real, vendendo de verdade.
 | `$ open r9_informatica` | **[R9 Informática](https://r9-informatica.netlify.app/)** | Site institucional de assistência técnica, focado em conversão direta pelo WhatsApp. |
 | `$ open ayesha_hair_salon` | **[Ayesha Hair Salon](https://vrs-z.github.io/Hair_Salon/)** | Landing page de salão de beleza com identidade visual elegante. |
 
----
-
-## stack
-
-![React](https://img.shields.io/badge/React-0D0303?style=for-the-badge&logo=react&logoColor=FF2222)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D0303?style=for-the-badge&logo=typescript&logoColor=FF2222)
-![Vite](https://img.shields.io/badge/Vite-0D0303?style=for-the-badge&logo=vite&logoColor=FF2222)
-![Laravel](https://img.shields.io/badge/Laravel-0D0303?style=for-the-badge&logo=laravel&logoColor=FF2222)
-![PHP](https://img.shields.io/badge/PHP-0D0303?style=for-the-badge&logo=php&logoColor=FF2222)
-![MySQL](https://img.shields.io/badge/MySQL-0D0303?style=for-the-badge&logo=mysql&logoColor=FF2222)
-![Git](https://img.shields.io/badge/Git-0D0303?style=for-the-badge&logo=git&logoColor=FF2222)
-![Netlify](https://img.shields.io/badge/Netlify-0D0303?style=for-the-badge&logo=netlify&logoColor=FF2222)
-
 <br>
+
+<img src="assets/stack.svg" alt="stack" width="100%" />
 
 <div align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=VRS-Z&background=0D0303&border=FF2222&stroke=FF2222&ring=FF2222&fire=FF2222&currStreakLabel=FF2222&sideLabels=F5EDED&currStreakNum=F5EDED&sideNums=F5EDED&dates=8F6666&border_radius=0" alt="streak stats" />
 </div>
 
----
+<br>
 
-## contato
-
-```
-contato.sh                                                          ● CONEXÃO ABERTA
-```
-
-**Tá esperando o que?** Entre em contato e vamos trabalhar juntos.
+<img src="assets/contato.svg" alt="contato" width="100%" />
 
 <div align="center">
 
