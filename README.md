@@ -71,11 +71,6 @@ produção e uso real, vendendo de verdade.
 <br>
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=VRS-Z&show_icons=true&hide_title=true&bg_color=0D0303&title_color=FF2222&text_color=F5EDED&icon_color=FF2222&border_color=FF2222&border_radius=0" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VRS-Z&layout=compact&bg_color=0D0303&title_color=FF2222&text_color=F5EDED&border_color=FF2222&border_radius=0" alt="top langs" />
-</div>
-
-<div align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=VRS-Z&background=0D0303&border=FF2222&stroke=FF2222&ring=FF2222&fire=FF2222&currStreakLabel=FF2222&sideLabels=F5EDED&currStreakNum=F5EDED&sideNums=F5EDED&dates=8F6666&border_radius=0" alt="streak stats" />
 </div>
 
