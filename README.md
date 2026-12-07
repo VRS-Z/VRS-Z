@@ -1,35 +1,34 @@
-<div align="center">
-<img src="assets/masthead.svg" alt="Otávio Mendes — Desenvolvedor FullStack" width="100%" />
-</div>
+<sub>DESENVOLVEDOR WEB</sub>
 
-**[Portfólio completo →](https://vrs-z.github.io/Portfolio/)**
+# Otávio Mendes
 
-<div align="center">
-<img src="assets/destaque.svg" alt="Projeto em destaque: Fiore di Campo" width="100%" />
-</div>
+*Desenvolvo sites e sistemas web sob medida e cuido da gestão de redes sociais e do tráfego pago dos projetos que assino. Do código ao resultado, com cliente atendido e venda real.*
 
-**[Visitar fioredicampo.com.br ↗](https://www.fioredicampo.com.br/)**
+[Portfólio](https://vrs-z.github.io/Portfolio/) &nbsp;·&nbsp; [Email](mailto:omendes222@gmail.com) &nbsp;·&nbsp; [WhatsApp](https://wa.me/5588996293537) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/iamsadbel/)
 
-<div align="center">
-<img src="assets/label-outros.svg" alt="Outros projetos" width="100%" />
-</div>
+<br>
 
-| Projeto | Descrição |
-|---|---|
-| **[Software de Gestão Médico](https://vrs-z.github.io/Teste_XAAP/)** | Sistema pra organizar atendimentos, pacientes e processos internos de clínicas/consultórios. |
-| **[Ativarecargas](https://shiny-naiad-d2a603.netlify.app/)** | Loja de Gift Cards com foco em experiência simples e rápida de compra. |
-| **[IECEFET](https://vrs-z.github.io/IECEFET_SITE_01/)** | Site institucional pra reforçar a presença digital da instituição. |
-| **[R9 Informática](https://r9-informatica.netlify.app/)** | Site institucional de assistência técnica, focado em conversão direta pelo WhatsApp. |
-| **[Ayesha Hair Salon](https://vrs-z.github.io/Hair_Salon/)** | Landing page de salão de beleza com identidade visual elegante. |
+<sub>PROJETO EM DESTAQUE</sub>
 
-<div align="center">
-<img src="assets/stack.svg" alt="stack" width="100%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=VRS-Z&background=FAF7F2&border=D9D2C7&stroke=D9D2C7&ring=7B2E2E&fire=7B2E2E&currStreakLabel=7B2E2E&sideLabels=1E1B18&currStreakNum=1E1B18&sideNums=1E1B18&dates=6B655C&border_radius=4" alt="streak stats" />
-<img src="assets/contato.svg" alt="contato" width="100%" />
-</div>
+## Fiore di Campo
 
-<div align="center">
+E-commerce completo de mel, em produção desde julho de 2026, com catálogo, carrinho e checkout com pagamento via Pix e cartão, frete calculado em tempo real e três painéis administrativos (administração, operação e comercial).
 
-[Email](mailto:omendes222@gmail.com) · [WhatsApp](https://wa.me/5588996293537) · [Instagram](https://www.instagram.com/iamsadbel/) · [Portfólio](https://vrs-z.github.io/Portfolio/)
+**[fioredicampo.com.br ↗](https://www.fioredicampo.com.br/)** &nbsp;·&nbsp; React · TypeScript · Vite · Laravel · MySQL
 
-</div>
+<br>
+
+<sub>OUTROS PROJETOS</sub>
+
+| Projeto | Sobre |
+| :-- | :-- |
+| PDV Água Vitória | Sistema de caixa e distribuição de água mineral, em produção desde outubro de 2026. Vendas, carradas, fiado, garrafões e livro caixa, funcionando até sem internet. |
+| [Software de Gestão Médico](https://vrs-z.github.io/Teste_XAAP/) | Organiza atendimentos, pacientes e processos internos de clínicas e consultórios. |
+| [Ativarecargas](https://shiny-naiad-d2a603.netlify.app/) | Loja de gift cards com compra simples e rápida. |
+| [IECEFET](https://vrs-z.github.io/IECEFET_SITE_01/) | Site institucional que reforça a presença digital da instituição. |
+| [R9 Informática](https://r9-informatica.netlify.app/) | Site de assistência técnica, com conversão direta pelo WhatsApp. |
+<br>
+
+<sub>FERRAMENTAS</sub>
+
+React &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Vite &nbsp;·&nbsp; Laravel &nbsp;·&nbsp; PHP &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; SQLite &nbsp;·&nbsp; Git &nbsp;·&nbsp; Netlify
