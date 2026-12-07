@@ -22,7 +22,7 @@ E-commerce completo de mel, em produção desde julho de 2026, com catálogo, ca
 
 | Projeto | Sobre |
 | :-- | :-- |
-| PDV Água Vitória | Sistema de caixa e distribuição de água mineral, em produção desde outubro de 2026. Vendas, carradas, fiado, garrafões e livro caixa, funcionando até sem internet. |
+| [PDV Água Vitória](https://vrs-z.github.io/pdv-agua-vitoria/) | Sistema de caixa e distribuição de água mineral, em produção desde outubro de 2026. Vendas, carradas, fiado, garrafões e livro caixa, funcionando até sem internet. |
 | [Software de Gestão Médico](https://vrs-z.github.io/Teste_XAAP/) | Organiza atendimentos, pacientes e processos internos de clínicas e consultórios. |
 | [Ativarecargas](https://shiny-naiad-d2a603.netlify.app/) | Loja de gift cards com compra simples e rápida. |
 | [IECEFET](https://vrs-z.github.io/IECEFET_SITE_01/) | Site institucional que reforça a presença digital da instituição. |
